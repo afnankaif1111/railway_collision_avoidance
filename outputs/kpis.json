@@ -1,0 +1,20 @@
+{
+  "data_stats": {
+    "nodes": 50,
+    "edges": 186,
+    "T": 90,
+    "trains": 35
+  },
+  "risk_model_metrics": {
+    "AUC": 0.6785287551783293,
+    "ACC": 0.6418757467144564,
+    "F1": 0.7330215987530617,
+    "rows": 16740
+  },
+  "dispatcher_kpis": {
+    "runtime_sec": 0.8530139923095703,
+    "scheduled_trains": 35,
+    "failed_trains": 0,
+    "conflicts_prevented_proxy": 148
+  }
+}
